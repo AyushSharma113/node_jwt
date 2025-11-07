@@ -1,0 +1,15 @@
+1 -- npm init -y 
+2 -- change type from common js to module in package.json
+3 -- npm i -D typescript @type/node ts-node
+4 -- npx tsc --init
+5 -- uncomment rootdir and outdir
+6 -- create src folder
+7 -- create index.ts file in src
+7 -- modify package.json
+        - "build": "tsc"
+        - "start": "nodemon dist/index.js"
+        - "dev": nodemon src/index.ts
+
+8 -- these are the packages you are going to need for a common node js backend
+        npm install -D typescript ts-node @types/node @types/express
+        npm install express bcryptjs cookie-parser cors jsonwebtoken mongoose
